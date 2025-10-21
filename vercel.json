@@ -10,9 +10,5 @@
     "src/api/**/*.ts": {
       "runtime": "nodejs18.x"
     }
-  },
-  "env": {
-    "NEXTAUTH_URL": "https://your-app-name.vercel.app",
-    "NEXTAUTH_SECRET": "your-nextauth-secret-here"
   }
 }
