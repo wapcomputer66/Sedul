@@ -1789,7 +1789,7 @@ export default function Home() {
           <div className="bg-white rounded-xl shadow-2xl w-full max-w-md overflow-hidden">
             <div className="bg-gradient-to-r from-orange-400 to-orange-500 text-white p-6 sm:p-8 text-center">
               <div className="text-4xl sm:text-5xl lg:text-6xl mb-3">🌾</div>
-              <h1 className="text-2xl sm:text-3xl font-bold mb-2 text-center bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">LRMS</h1>
+              <h1 className="text-2xl sm:text-3xl font-bold mb-2 text-center text-black">LRMS</h1>
               <p className="text-orange-100 text-sm sm:text-base">Land Record Management System</p>
             </div>
             
@@ -1949,7 +1949,7 @@ export default function Home() {
               {/* Logo and Brand */}
               <div className="flex items-center space-x-2 sm:space-x-4">
                 <div>
-                  <h1 className="xl:text-2xl font-bold tracking-tight text-center bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">LRMS</h1>
+                  <h1 className="xl:text-2xl font-bold tracking-tight text-center text-black">LRMS</h1>
                   <p className="text-gray-600 text-xs sm:text-sm hidden xs:block">Land Record Management System</p>
                 </div>
               </div>
@@ -2188,9 +2188,12 @@ export default function Home() {
                 )} */}
 
                 {/* Online Status Indicator - PC */}
-                <div className="hidden lg:flex items-center px-3 py-1.5 bg-gradient-to-r from-orange-100 via-orange-200 to-orange-300 backdrop-blur-sm rounded-full border border-orange-300">
+                <div className="hidden lg:flex items-center space-x-2 px-3 py-1.5 bg-gradient-to-r from-orange-100 via-orange-200 to-orange-300 backdrop-blur-sm rounded-full border border-orange-300">
                   <span className="text-lg">
                     {isOnline ? '🟢' : '🔴'}
+                  </span>
+                  <span className="text-sm font-medium text-black">
+                    {isOnline ? 'Online' : 'Offline'}
                   </span>
                 </div>
 
@@ -2224,7 +2227,7 @@ export default function Home() {
               {/* Logo and Brand */}
               <div className="flex items-center space-x-2 sm:space-x-4">
                 <div>
-                  <h1 className="xl:text-2xl font-bold tracking-tight text-center bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">LRMS</h1>
+                  <h1 className="xl:text-2xl font-bold tracking-tight text-center text-black">LRMS</h1>
                   <p className="text-gray-600 text-xs sm:text-sm hidden xs:block">Land Record Management System</p>
                 </div>
               </div>
@@ -2355,7 +2358,7 @@ export default function Home() {
       {activeTab !== 'form' && (
         <button
           onClick={() => handleTabSwitch('form')}
-          className="fixed bottom-20 right-4 w-14 h-14 bg-gradient-to-r from-green-500 to-green-600 rounded-full shadow-lg flex items-center justify-center text-white hover:scale-110 transition-transform z-40 lg:hidden"
+          className="fixed bottom-32 right-4 w-14 h-14 bg-gradient-to-r from-green-500 to-green-600 rounded-full shadow-lg flex items-center justify-center text-white hover:scale-110 transition-transform z-40 lg:hidden"
         >
           <Plus className="w-6 h-6" />
         </button>
@@ -4175,7 +4178,7 @@ export default function Home() {
       {user && (
         <button
           onClick={() => setShowFloatingForm(true)}
-          className="fixed bottom-6 right-6 z-50 bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white rounded-full p-4 shadow-2xl hover:shadow-3xl transform hover:scale-110 transition-all duration-300 group hidden lg:block"
+          className="fixed bottom-32 right-6 z-50 bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white rounded-full p-4 shadow-2xl hover:shadow-3xl transform hover:scale-110 transition-all duration-300 group hidden lg:block"
           aria-label="Quick Form"
         >
           <svg
