@@ -3350,7 +3350,7 @@ export default function Home() {
 
       {/* Record View Popup */}
       <Dialog open={showRecordView} onOpenChange={setShowRecordView}>
-        <DialogContent className="max-w-2xl w-full mx-4 max-h-[90vh] overflow-y-auto">
+        <DialogContent className="max-w-lg w-full ml-0 mr-6 pl-0 pr-6 max-h-[90vh] overflow-y-auto">
           <div className="text-center mb-4">
             <div className="text-4xl sm:text-6xl mb-4">📋</div>
             <h2 className="text-xl sm:text-2xl font-bold text-blue-600 mb-2 text-center">रिकॉर्ड की पूरी जानकारी</h2>
@@ -3419,7 +3419,7 @@ export default function Home() {
 
       {/* Edit Record Popup */}
       <Dialog open={showEditRecord} onOpenChange={setShowEditRecord}>
-        <DialogContent className="max-w-2xl">
+        <DialogContent className="max-w-lg w-full ml-0 mr-6 pl-0 pr-6 max-h-[90vh] overflow-y-auto">
           <div className="text-center mb-4">
             <div className="text-6xl mb-4">✏️</div>
             <h2 className="text-2xl font-bold text-blue-600 mb-2 text-center">रिकॉर्ड एडिट करें</h2>
@@ -3564,7 +3564,7 @@ export default function Home() {
 
       {/* Delete Project Confirmation Dialog */}
       <Dialog open={!!projectToDelete} onOpenChange={() => setProjectToDelete(null)}>
-        <DialogContent className="max-w-md">
+        <DialogContent className="max-w-sm w-full ml-0 mr-6 pl-0 pr-6">
           <div className="text-center mb-4">
             <div className="text-6xl mb-4">⚠️</div>
             <h2 className="text-2xl font-bold text-red-600 mb-2">प्रोजेक्ट डिलीट करें?</h2>
@@ -3595,7 +3595,7 @@ export default function Home() {
 
       {/* Delete Raiyat Confirmation Dialog */}
       <Dialog open={!!raiyatToDelete} onOpenChange={() => setRaiyatToDelete(null)}>
-        <DialogContent className="max-w-md">
+        <DialogContent className="max-w-sm w-full ml-0 mr-6 pl-0 pr-6">
           <div className="text-center mb-4">
             <div className="text-6xl mb-4">⚠️</div>
             <h2 className="text-2xl font-bold text-orange-600 mb-2">रैयत डिलीट करें?</h2>
@@ -3639,7 +3639,7 @@ export default function Home() {
 
       {/* Delete Record Confirmation Dialog */}
       <Dialog open={!!recordToDelete} onOpenChange={() => setRecordToDelete(null)}>
-        <DialogContent className="max-w-md">
+        <DialogContent className="max-w-sm w-full ml-0 mr-6 pl-0 pr-6">
           <div className="text-center mb-4">
             <div className="text-6xl mb-4">⚠️</div>
             <h2 className="text-2xl font-bold text-red-600 mb-2">रिकॉर्ड डिलीट करें?</h2>
@@ -3684,7 +3684,7 @@ export default function Home() {
 
       {/* Import File Popup */}
       <Dialog open={showImportPopup} onOpenChange={setShowImportPopup}>
-        <DialogContent className="max-w-md w-full mx-4 max-h-[85vh] overflow-y-auto">
+        <DialogContent className="max-w-sm w-full ml-0 mr-6 pl-0 pr-6 max-h-[85vh] overflow-y-auto">
           <div className="text-center mb-4">
             <div className="text-3xl sm:text-4xl mb-2">📤</div>
             <h2 className="text-lg sm:text-xl font-bold text-blue-600 mb-1">फाइल इंपोर्ट करें</h2>
@@ -3778,7 +3778,7 @@ export default function Home() {
 
       {/* Profile Update Dialog */}
       <Dialog open={showProfileUpdate} onOpenChange={setShowProfileUpdate}>
-        <DialogContent className="max-w-md">
+        <DialogContent className="max-w-sm w-full ml-0 mr-6 pl-0 pr-6">
           <div className="text-center mb-4">
             <div className="text-6xl mb-4">👤</div>
             <h2 className="text-2xl font-bold text-blue-600 mb-2">प्रोफाइल अपडेट करें</h2>
@@ -3845,7 +3845,7 @@ export default function Home() {
 
       {/* Delete Account Confirmation Dialog */}
       <Dialog open={showDeleteAccountDialog} onOpenChange={setShowDeleteAccountDialog}>
-        <DialogContent className="max-w-md">
+        <DialogContent className="max-w-sm w-full ml-0 mr-6 pl-0 pr-6">
           <div className="text-center mb-6">
             <div className="text-6xl mb-4">⚠️</div>
             <h2 className="text-2xl font-bold text-red-600 mb-2">खाता डिलीट करें</h2>
@@ -3919,7 +3919,7 @@ export default function Home() {
 
       {/* Payment Add Modal */}
       <Dialog open={showPaymentModal} onOpenChange={setShowPaymentModal}>
-        <DialogContent className="max-w-md">
+        <DialogContent className="max-w-sm w-full ml-0 mr-6 pl-0 pr-6">
           <div className="text-center mb-4">
             <div className="text-6xl mb-4">💰</div>
             <h2 className="text-2xl font-bold text-green-600 mb-2">पेमेंट जोड़ें</h2>
@@ -4010,7 +4010,7 @@ export default function Home() {
 
       {/* Edit Payment Modal */}
       <Dialog open={showEditPaymentModal} onOpenChange={setShowEditPaymentModal}>
-        <DialogContent className="sm:max-w-md">
+        <DialogContent className="max-w-sm w-full ml-0 mr-6 pl-0 pr-6">
           <DialogHeader>
             <DialogTitle className="text-xl font-bold text-center flex items-center justify-center space-x-2">
               💰 पेमेंट अपडेट करें
@@ -4205,7 +4205,7 @@ export default function Home() {
 
       {/* Floating Form Dialog */}
       <Dialog open={showFloatingForm} onOpenChange={setShowFloatingForm}>
-        <DialogContent className="max-w-4xl w-full mx-4 max-h-[90vh] overflow-y-auto">
+        <DialogContent className="max-w-xl w-full ml-0 mr-6 pl-0 pr-6 max-h-[90vh] overflow-y-auto">
           <div className="text-center mb-6">
             <div className="text-5xl mb-3">📝</div>
             <h2 className="text-2xl font-bold text-blue-600 mb-2">Land Record Form</h2>

@@ -12,7 +12,7 @@ interface ProcessingModalProps {
 export default function ProcessingModal({ isOpen, message, subMessage }: ProcessingModalProps) {
   return (
     <Dialog open={isOpen}>
-      <DialogContent className="sm:max-w-md border-0 shadow-2xl bg-gradient-to-br from-slate-50 to-white mx-4">
+      <DialogContent className="max-w-sm border-0 shadow-2xl bg-gradient-to-br from-slate-50 to-white ml-0 mr-6 pl-0 pr-6">
         <div className="flex flex-col items-center justify-center py-6 sm:py-8 space-y-4 sm:space-y-6">
           {/* Animated Loader Container */}
           <div className="relative">
