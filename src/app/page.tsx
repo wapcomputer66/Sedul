@@ -2830,6 +2830,9 @@ export default function Home() {
                   onRaiyatClick={handleRaiyatChartClick}
                 />
 
+                {/* Spacer for better visual separation */}
+                <div className="my-8"></div>
+
                 {/* Clear Filter Button - Only show when filter is active */}
                 {currentRaiyatFilter && (
                   <div className="mb-6 flex items-center justify-between">
@@ -4178,7 +4181,7 @@ export default function Home() {
       {user && (
         <button
           onClick={() => setShowFloatingForm(true)}
-          className="fixed bottom-32 right-6 z-50 bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white rounded-full p-4 shadow-2xl hover:shadow-3xl transform hover:scale-110 transition-all duration-300 group hidden lg:block"
+          className="fixed bottom-24 right-6 z-50 bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white rounded-full p-4 shadow-2xl hover:shadow-3xl transform hover:scale-110 transition-all duration-300 group hidden lg:block"
           aria-label="Quick Form"
         >
           <svg
