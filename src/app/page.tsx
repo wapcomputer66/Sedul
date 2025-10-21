@@ -1976,7 +1976,7 @@ export default function Home() {
                           <span className="font-semibold">Loading</span>
                         </div>
                       ) : (
-                        <span className={`font-semibold transition-all duration-300 ${activeTab === 'projects' ? 'animate-pulse' : ''}`}>Projects</span>
+                        <span className={`font-semibold transition-all duration-300 ${activeTab === 'projects' ? 'animate-pulse' : ''}`}>प्रोजेक्ट्स</span>
                       )}
                     </div>
                   </button>
@@ -2103,7 +2103,7 @@ export default function Home() {
                       </div>
                       <div className="min-w-0">
                         <div className="text-sm font-semibold text-black truncate max-w-[150px]">
-                          {currentProject?.name || 'No Project'}
+                          {currentProject?.name || 'कोई प्रोजेक्ट नहीं'}
                         </div>
                         <div className="text-xs text-gray-600">
                           {stats.totalRecords} records
@@ -2245,7 +2245,7 @@ export default function Home() {
                       </div>
                       <div className="hidden sm:block min-w-0">
                         <div className="text-sm font-semibold text-black truncate max-w-[120px]">
-                          {currentProject?.name || 'No Project'}
+                          {currentProject?.name || 'कोई प्रोजेक्ट नहीं'}
                         </div>
                         <div className="text-xs text-gray-600">
                           {stats.totalRecords} records
